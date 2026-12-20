@@ -9,19 +9,19 @@ A single-page web application comparing **15 CMS platforms** across **110 featur
 | Key  | CMS          | Type                   |
 |------|-------------|------------------------|
 | `cr` | Craft CMS 5 | Full-stack CMS         |
-| `di` | Directus 11 | Database Wrapper CMS   |
-| `d`  | Drupal 11   | Full-stack CMS         |
+| `di` | Directus 12 | Database Wrapper CMS   |
+| `d`  | Drupal 12   | Full-stack CMS         |
 | `gh` | Ghost 6     | Publishing CMS         |
 | `jo` | Joomla 6    | Full-stack CMS         |
-| `k`  | KeystoneJS 6| Headless CMS           |
+| `k`  | KeystoneJS 6 (core 9)| Headless CMS           |
 | `oc` | October CMS 4| Full-stack CMS        |
 | `p`  | Payload CMS | Headless CMS + Framework|
 | `pl` | Plone 6     | Full-stack CMS         |
 | `s`  | Strapi v5   | Headless CMS           |
 | `su` | Sulu CMS 3  | Full-stack CMS         |
 | `t3` | TYPO3 14    | Full-stack CMS         |
-| `um` | Umbraco 17  | Full-stack CMS         |
-| `wa` | Wagtail 7   | Full-stack CMS         |
+| `um` | Umbraco 19  | Full-stack CMS         |
+| `wa` | Wagtail 8   | Full-stack CMS         |
 | `wp` | WordPress   | Full-stack CMS         |
 
 **All lists, tables, and data MUST be in alphabetical order by CMS name.**

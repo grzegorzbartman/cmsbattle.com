@@ -14,25 +14,24 @@
       "PHP/Yii — no TypeScript, smaller ecosystem than WordPress/Drupal",
       "No native ETL/migration framework (Feed Me plugin only)",
       "No advanced multi-step editorial workflows in core",
-      "No AI or personalization features built-in"
+      "MCP connects external AI tools rather than providing a built-in chat interface"
     ],
     "bestFor": "Design agencies, content-rich websites, digital experiences where content modeling and developer experience are paramount. Projects needing clean config management.",
     "avoidIf": "You need a free open-source license for teams, enterprise workflows, large-scale migration tools, or JS/TS stack."
   },
   {
-    "name": "Directus 11",
+    "name": "Directus 12",
     "color": "var(--directus)",
     "strengths": [
       "Database-first — wrapper for any SQL database",
-      "Policy-based access control (v11) — very granular",
+      "Policy-based access control — very granular",
       "REST + GraphQL + WebSockets (real-time)",
-      "Flows — visual automation builder",
+      "Flows — visual automation with AI text and image generation",
       "Full white-label branding, 30+ admin languages"
     ],
     "weaknesses": [
       "Schema in DB, not in code — difficult config management",
       "No faceted search, ETL, or migration framework",
-      "Content versioning — still maturing (breaking changes in v11)",
       "Custom logic requires extensions (less flexible than hooks)",
       "No routing/URL management (pure headless)"
     ],
@@ -40,7 +39,7 @@
     "avoidIf": "You need git-based config management, complex content workflows, or full-stack rendering."
   },
   {
-    "name": "Drupal 11",
+    "name": "Drupal 12",
     "color": "var(--drupal)",
     "strengths": [
       "Most powerful content modeling system (entity/bundle/fields)",
@@ -100,7 +99,7 @@
     "avoidIf": "You need headless-first architecture, JS/TS stack, or the largest possible plugin ecosystem."
   },
   {
-    "name": "KeystoneJS 6",
+    "name": "KeystoneJS 6 (core 9)",
     "color": "var(--keystone)",
     "strengths": [
       "Elegant schema API — clean TypeScript",
@@ -113,8 +112,7 @@
       "NO i18n — multilingual does not exist in core (issue #322 since 2018!)",
       "NO revision/versioning system",
       "Small ecosystem — no marketplace, few plugins",
-      "GraphQL only — no REST API",
-      "Slow development — no releases since May 2025"
+      "GraphQL only — no REST API"
     ],
     "bestFor": "Small-medium English-only projects with simple data models. Developers who love GraphQL and Prisma.",
     "avoidIf": "You need multilingual, versioning, REST API, or a rich plugin ecosystem."
@@ -240,7 +238,7 @@
     "avoidIf": "You have a small team, need JS/TS stack, want headless-first, or need quick MVP."
   },
   {
-    "name": "Umbraco 17",
+    "name": "Umbraco 19",
     "color": "var(--umbraco)",
     "strengths": [
       "Exceptional content modeling — Document Types, compositions, Block Grid/List editors",
@@ -252,7 +250,7 @@
     "weaknesses": [
       "C#/.NET — no TypeScript, .NET expertise required, smaller open-source community than PHP CMS",
       "SEO features require custom properties or packages — no core SEO tab",
-      "No AI features built-in — relies on community packages",
+      "AI requires separate Umbraco.AI packages",
       "Config sync requires uSync plugin or paid Umbraco Deploy — not core",
       "No native GraphQL API — REST only"
     ],
@@ -260,7 +258,7 @@
     "avoidIf": "You need a JS/TS stack, built-in SEO tools, AI features, GraphQL API, or a fully open-source solution with free config management."
   },
   {
-    "name": "Wagtail 7",
+    "name": "Wagtail 8",
     "color": "var(--wagtail)",
     "strengths": [
       "StreamField — flexible, nestable content blocks with real-time preview",
@@ -280,12 +278,12 @@
     "avoidIf": "You need a JS/TS stack, visual drag-and-drop page building, field-level permissions, or a massive plugin marketplace."
   },
   {
-    "name": "WordPress 6.9",
+    "name": "WordPress 7.2",
     "color": "var(--wordpress)",
     "strengths": [
       "Largest ecosystem — 60k+ plugins, themes for everything",
       "Easiest onboarding — everyone knows WordPress",
-      "Gutenberg block editor — powerful visual editing",
+      "Block editor with real-time collaboration and Notes",
       "Native revisions, scheduled publishing, media library",
       "WP-CLI and massive community support"
     ],

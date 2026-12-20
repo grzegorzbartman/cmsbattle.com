@@ -8,11 +8,11 @@
 // ==========================
 const CMS_NAMES = {
   cr: 'Craft CMS',
-  di: 'Directus 11',
-  d:  'Drupal 11',
+  di: 'Directus 12',
+  d:  'Drupal 12',
   gh: 'Ghost',
   jo: 'Joomla',
-  k:  'KeystoneJS 6',
+  k:  'KeystoneJS 6 (core 9)',
   oc: 'October CMS',
   p:  'Payload CMS',
   pl: 'Plone 6',
