@@ -1834,14 +1834,15 @@ footer a:hover {
 }
 
 .qfd-bar-row {
-  display: flex;
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr) 9ch;
   align-items: center;
   gap: 0.6rem;
   margin-bottom: 0.4rem;
 }
 
 .qfd-bar-label {
-  min-width: 110px;
+  overflow-wrap: anywhere;
   font-size: 0.78rem;
   font-weight: 600;
   font-family: var(--font-mono);
@@ -1849,7 +1850,6 @@ footer a:hover {
 }
 
 .qfd-bar-track {
-  flex: 1;
   height: 22px;
   background: var(--bg3);
   border-radius: 3px;
@@ -1860,11 +1860,6 @@ footer a:hover {
 .qfd-bar-fill {
   height: 100%;
   border-radius: 2px;
-  transition: width 0.5s ease-out;
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  padding-right: 6px;
   background: var(--text-dim);
 }
 
@@ -1876,11 +1871,9 @@ footer a:hover {
   font-family: var(--font-mono);
   font-size: 0.65rem;
   font-weight: 700;
-  color: var(--bg);
-}
-
-.qfd-bar-winner .qfd-bar-pts {
-  color: #fff;
+  color: var(--text);
+  text-align: right;
+  white-space: nowrap;
 }
 
 /* Custom requirements */
@@ -2161,8 +2154,12 @@ footer a:hover {
     flex-direction: column;
   }
 
+  .qfd-bar-row {
+    grid-template-columns: 80px minmax(0, 1fr) 64px;
+    gap: 0.3rem;
+  }
+
   .qfd-bar-label {
-    min-width: 80px;
     font-size: 0.68rem;
   }
 

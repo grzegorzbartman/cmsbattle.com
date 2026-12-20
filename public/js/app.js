@@ -346,7 +346,7 @@ document.addEventListener('alpine:init', () => {
 
     barWidth(score) {
       if (this.maxScore === 0) return '0%';
-      return Math.round((score / this.maxScore) * 100) + '%';
+      return (score / this.maxScore) * 100 + '%';
     },
 
     cellHeatClass(req, cmsKey) {
