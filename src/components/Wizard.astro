@@ -138,7 +138,6 @@
                 <div class="qfd-bar-label" x-text="cmsNames[item.key]"></div>
                 <div class="qfd-bar-track">
                   <div class="qfd-bar-fill"
-                    :class="{ 'qfd-bar-winner': winner && item.key === winner.key }"
                     :style="'width:' + barWidth(item.score)"></div>
                 </div>
                 <span class="qfd-bar-pts" x-text="item.score + ' pts'"></span>

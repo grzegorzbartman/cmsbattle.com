@@ -1863,8 +1863,12 @@ footer a:hover {
   background: var(--text-dim);
 }
 
-.qfd-bar-winner {
-  background: var(--accent) !important;
+.qfd-bar-row:first-of-type .qfd-bar-fill {
+  background: var(--accent);
+}
+
+.qfd-bar-row:is(:nth-of-type(2), :nth-of-type(3)) .qfd-bar-fill {
+  background: var(--cyan);
 }
 
 .qfd-bar-pts {
