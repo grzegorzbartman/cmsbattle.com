@@ -103,7 +103,7 @@ The easiest way to contribute -- no code changes needed:
 
 ### Add a New CMS
 
-Adding a CMS requires scoring all 110 features and updating multiple files. See the detailed guide in `.cursor/skills/add-new-cms/SKILL.md`.
+Adding a CMS requires scoring all 110 features and updating multiple files. See the detailed guide in `.agents/skills/add-new-cms/SKILL.md`.
 
 ### Improve the UI
 

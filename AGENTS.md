@@ -81,7 +81,7 @@ cmsbattle.com/
 │       ├── Confidence.astro   # Methodology & confidence levels
 │       └── Footer.astro       # Footer
 ├── AGENTS.md
-└── .cursor/skills/
+└── .agents/skills/
     ├── add-new-cms/SKILL.md          # Skill for adding a new CMS platform
     ├── test-application/SKILL.md     # Skill for testing the app via Chrome DevTools
     └── update-cms-releases/SKILL.md  # Skill for updating release dates
@@ -180,7 +180,7 @@ This is a major change affecting every file:
 
 ### Updating release versions
 
-Follow the skill at `.cursor/skills/update-cms-releases/SKILL.md`. Edit `data/releases.json` only.
+Follow the skill at `.agents/skills/update-cms-releases/SKILL.md`. Edit `data/releases.json` only.
 
 ---
 

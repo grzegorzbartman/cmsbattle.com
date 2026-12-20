@@ -213,7 +213,7 @@ Update these files **in this order** (dependencies flow top-down):
 | # | File | What to update |
 |---|------|----------------|
 | 13 | `AGENTS.md` | Update CMS count, key mapping table, alphabetical list, tooltip keys, color variables |
-| 14 | `.cursor/skills/update-cms-releases/SKILL.md` | Add new CMS to the release check table |
+| 14 | `.agents/skills/update-cms-releases/SKILL.md` | Add new CMS to the release check table |
 
 ---
 
